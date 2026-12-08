@@ -33,8 +33,13 @@ portfolio-mahasiswa-mi/
 ├── js/
 │   ├── config.js
 │   └── main.js
+├── public/
+│   └── images/
+│       ├── fotoku.jpeg
+│       ├── web_portal_tambakrigadung.png
+│       └── web_portal_tambakrigadung.webp
 └── assets/
-    └── (foto profil atau CV jika sudah tersedia)
+    └── (CV dan aset tambahan)
 ```
 
 ## Tahapan Agile yang disarankan
@@ -50,3 +55,10 @@ portfolio-mahasiswa-mi/
 - Glass effect dibuat dengan transparansi, border tipis, dan `backdrop-filter`.
 - Animasi reveal memakai `IntersectionObserver` dan dinonaktifkan untuk pengguna yang memilih `prefers-reduced-motion`.
 - Proyek ini tidak memakai backend. Tautan email menggunakan aplikasi email melalui `mailto:`.
+
+
+## Gambar proyek
+
+- Hero menggunakan `public/images/fotoku.jpeg`.
+- Kartu Portal Informasi Desa menggunakan preview terkompresi `public/images/web_portal_tambakrigadung.webp`.
+- Klik gambar Portal Desa untuk membuka tangkapan layar PNG beresolusi penuh.
