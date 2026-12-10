@@ -27,7 +27,7 @@ body {
   margin: 0;
   color: var(--text);
   background: radial-gradient(ellipse at 8% 12%, rgba(115, 148, 172, .14), transparent 34rem), radial-gradient(ellipse at 92% 42%, rgba(53, 75, 96, .2), transparent 38rem), var(--ink);
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 16px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -618,6 +618,17 @@ summary:focus-visible,
   padding: .42rem .95rem;
   font-size: .72rem;
   letter-spacing: .06em;
+  color: var(--text);
+  background: rgba(184, 208, 222, .04);
+  border-color: rgba(184, 208, 222, .24);
+  box-shadow: none;
+}
+
+.project-footer .project-view-btn:hover {
+  color: var(--ink);
+  background: var(--mist);
+  border-color: transparent;
+  box-shadow: 0 8px 30px rgba(184, 208, 222, .13);
 }
 
 .project-repo-btn {
@@ -949,20 +960,111 @@ summary:focus-visible,
   background: linear-gradient(180deg, transparent, rgba(53, 75, 96, .1));
 }
 
+.focus-hero {
+  max-width: 42rem;
+  margin: 0 auto 3.5rem;
+  text-align: center;
+}
+
+.focus-hero h2 {
+  margin: 0 auto 1rem;
+  text-align: center;
+  font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+  line-height: 1.08;
+}
+
+.focus-hero p {
+  margin: 0 auto 1.75rem;
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: .95rem;
+  line-height: 1.65;
+}
+
 .focus-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: .85rem;
+  gap: 2.2rem 1.5rem;
 }
 
-.focus-card {
-  position: relative;
-  min-height: 14.5rem;
-  padding: 1.3rem;
-  overflow: hidden;
-  border: 1px solid rgba(184, 208, 222, .15);
-  border-radius: var(--radius);
-  background: linear-gradient(145deg, rgba(53, 75, 96, .32), rgba(16, 24, 32, .52));
+.focus-col {
+  display: flex;
+  flex-direction: column;
+  padding-inline: 1.4rem;
+  border-left: 1px solid rgba(184, 208, 222, .18);
+  text-align: center;
+}
+
+.focus-col:nth-child(2) {
+  border-right: 1px solid rgba(184, 208, 222, .18);
+}
+
+.focus-col:nth-child(3) {
+  border-left: none;
+  border-right: 1px solid rgba(184, 208, 222, .18);
+}
+
+.focus-col h3 {
+  margin: 0 0 1rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.32rem;
+  font-weight: 400;
+}
+
+.focus-list {
+  list-style: none;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  display: grid;
+  gap: .5rem;
+  color: var(--muted);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+
+.focus-col .focus-status {
+  margin-top: auto;
+  align-self: center;
+  padding-bottom: .2rem;
+  border-bottom: 1px solid rgba(184, 208, 222, .4);
+  color: var(--text);
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: none;
+}
+
+.contact-actions {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+}
+
+.contact-btn {
+  min-width: 11.5rem;
+  gap: .55rem;
+  text-indent: 0;
+  color: var(--text);
+  background: rgba(184, 208, 222, .04);
+  border-color: rgba(184, 208, 222, .24);
+}
+
+.contact-btn:hover {
+  color: var(--ink);
+  background: var(--mist);
+  border-color: transparent;
+  box-shadow: 0 8px 30px rgba(184, 208, 222, .13);
+}
+
+.btn-icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex-shrink: 0;
+  object-fit: contain;
+  display: block;
 }
 
 .focus-number {
@@ -1121,6 +1223,43 @@ summary:focus-visible,
   margin: 0;
   color: var(--muted);
   font-size: .65rem;
+}
+
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .65rem;
+}
+
+.social-icon-link {
+  width: 2.35rem;
+  height: 2.35rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(184, 208, 222, .35);
+  border-radius: 50%;
+  background: rgba(184, 208, 222, .05);
+  transition: transform .2s ease, border-color .2s ease, background .2s ease;
+}
+
+.social-icon-link:hover {
+  transform: translateY(-2px);
+  border-color: var(--mist);
+  background: rgba(184, 208, 222, .16);
+}
+
+.social-icon-link img {
+  width: 1.1rem;
+  height: 1.1rem;
+  object-fit: contain;
+  display: block;
+}
+
+.social-icon-link img[alt="Telepon"] {
+  filter: brightness(0) invert(1);
 }
 
 .footer-inner p {

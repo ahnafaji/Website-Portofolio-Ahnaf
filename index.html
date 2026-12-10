@@ -8,6 +8,10 @@
   <meta name="description"
     content="Portofolio mahasiswa D4 Manajemen Informatika dengan minat pada UI/UX Design, Software Testing, dan Web Development.">
   <title>Portofolio | Ahnaf Zenoaji</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/config.js" defer></script>
   <script src="js/main.js" defer></script>
@@ -243,7 +247,7 @@
                     <li>Menyusun skenario End-to-End Testing menggunakan Puppeteer.</li>
                   </ul>
                 </details>
-                <a class="button button-primary project-view-btn" href="https://github.com/ahnafaji?tab=repositories"
+                <a class="button button-primary project-view-btn" href="https://github.com/ahnafaji/TaskMI"
                   target="_blank" rel="noreferrer">View Project</a>
               </div>
             </div>
@@ -254,29 +258,45 @@
 
     <section class="section section-focus" id="fokus">
       <div class="container">
-        <div class="section-heading reveal">
+        <div class="focus-hero reveal">
           <h2>Fokus bidang yang terus <em>saya eksplor</em></h2>
+          <p>Menggabungkan perancangan antarmuka, pengujian perangkat lunak, dan pengembangan web untuk menciptakan
+            pengalaman digital yang jelas, terstruktur, dan mudah digunakan.</p>
+          <a class="button button-primary" href="#kontak">Hubungi Saya</a>
         </div>
         <div class="focus-grid">
-          <article class="focus-card reveal">
-            <div class="focus-symbol symbol-design" aria-hidden="true"><i></i><b></b><span></span></div>
+          <article class="focus-col reveal">
             <h3>UI/UX Design</h3>
-            <p>Perancangan antarmuka, alur pengguna, wireframe, dan prototype dengan perhatian pada kebutuhan serta
-              kemudahan pengguna.</p>
-            <span class="focus-status">FOKUS UTAMA</span>
+            <ul class="focus-list">
+              <li>Perancangan Antarmuka (UI)</li>
+              <li>Alur Pengguna (User Flow)</li>
+              <li>Wireframing &amp; Prototyping</li>
+              <li>Desain Responsif</li>
+              <li>Usability &amp; Keterbacaan</li>
+            </ul>
+            <span class="focus-status">Fokus Utama</span>
           </article>
-          <article class="focus-card reveal">
-            <div class="focus-symbol symbol-testing" aria-hidden="true"><i></i><b></b></div>
+          <article class="focus-col reveal">
             <h3>Software Testing</h3>
-            <p>Mempelajari pengujian fungsional, usability testing, penyusunan skenario uji, dan pelaporan temuan.
-            </p>
-            <span class="focus-status">SEDANG DIPELAJARI</span>
+            <ul class="focus-list">
+              <li>Pengujian Fungsional</li>
+              <li>Usability Testing</li>
+              <li>Penyusunan Skenario Uji</li>
+              <li>Pelaporan Temuan (Bug Report)</li>
+              <li>End-to-End Testing</li>
+            </ul>
+            <span class="focus-status">Sedang Dipelajari</span>
           </article>
-          <article class="focus-card reveal">
-            <div class="focus-symbol symbol-web" aria-hidden="true"><i></i><b></b><span></span></div>
+          <article class="focus-col reveal">
             <h3>Web Development</h3>
-            <p>Membangun antarmuka web responsif dan memahami integrasi frontend dengan layanan backend.</p>
-            <span class="focus-status">PENGALAMAN PROYEK</span>
+            <ul class="focus-list">
+              <li>Antarmuka Web Responsif</li>
+              <li>Integrasi Frontend &amp; REST API</li>
+              <li>HTML5, CSS3 &amp; Tailwind CSS</li>
+              <li>JavaScript &amp; PHP / Laravel</li>
+              <li>Progressive Web App (PWA)</li>
+            </ul>
+            <span class="focus-status">Pengalaman Proyek</span>
           </article>
         </div>
       </div>
@@ -290,12 +310,12 @@
             digital.</p>
         </div>
         <div class="contact-actions">
-          <a class="button button-primary" data-link="email" href="#" hidden>Kirim email<span
+          <a class="button button-secondary contact-btn" data-link="email" href="#" hidden><img class="btn-icon" src="public/images/gmail.png" alt="" aria-hidden="true" />Kirim email<span
               aria-hidden="true"></span></a>
-          <a class="button button-secondary" data-link="linkedin" href="#" target="_blank" rel="noreferrer"
-            hidden>LinkedIn<span aria-hidden="true"></span></a>
-          <a class="button button-secondary" data-link="github" href="#" target="_blank" rel="noreferrer"
-            hidden>GitHub<span aria-hidden="true"></span></a>
+          <a class="button button-secondary contact-btn" data-link="linkedin" href="#" target="_blank" rel="noreferrer"
+            hidden><img class="btn-icon" src="public/images/linkedin.png" alt="" aria-hidden="true" />LinkedIn<span aria-hidden="true"></span></a>
+          <a class="button button-secondary contact-btn" data-link="github" href="#" target="_blank" rel="noreferrer"
+            hidden><img class="btn-icon" src="public/images/github.png" alt="" aria-hidden="true" />GitHub<span aria-hidden="true"></span></a>
         </div>
       </div>
     </section>
@@ -304,6 +324,26 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <a class="brand" href="#atas">PORTOFOLIO<span>.</span></a>
+      <div class="footer-social" aria-label="Sosial Media dan Kontak">
+        <a class="social-icon-link" href="tel:+6287832676432" aria-label="Telepon" title="Telepon">
+          <img src="public/images/telfon.png" alt="Telepon" loading="lazy" />
+        </a>
+        <a class="social-icon-link" href="mailto:ahnafzenoaji01@gmail.com" aria-label="Gmail" title="Gmail">
+          <img src="public/images/gmail.png" alt="Gmail" loading="lazy" />
+        </a>
+        <a class="social-icon-link" href="https://www.linkedin.com/in/ahnafzenoaji" target="_blank" rel="noreferrer"
+          aria-label="LinkedIn" title="LinkedIn">
+          <img src="public/images/linkedin.png" alt="LinkedIn" loading="lazy" />
+        </a>
+        <a class="social-icon-link" href="https://github.com/ahnafaji" target="_blank" rel="noreferrer"
+          aria-label="GitHub" title="GitHub">
+          <img src="public/images/github.png" alt="GitHub" loading="lazy" />
+        </a>
+        <a class="social-icon-link" href="https://www.instagram.com/ahnzaja" target="_blank" rel="noreferrer"
+          aria-label="Instagram" title="Instagram">
+          <img src="public/images/instagram.png" alt="Instagram" loading="lazy" />
+        </a>
+      </div>
       <span>© <span data-year></span> <span data-name>Ahnaf Zenoaji</span></span>
     </div>
   </footer>
