@@ -1,8 +1,8 @@
-# Portfolio Mahasiswa Manajemen Informatika
+# Website Portofolio Mahasiswa
 
 Portofolio statis dengan pendekatan mobile-first. Dibuat menggunakan HTML, CSS, dan JavaScript murni agar mudah dipahami, diubah, dan dipublikasikan tanpa proses build atau dependensi tambahan.
 
-## Menyiapkan konten
+## Penyiapan konten
 
 1. Buka `js/config.js`.
 2. Ganti `name` dengan nama lengkap.
